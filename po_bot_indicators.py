@@ -1,3 +1,12 @@
+"""Pocket Option Trading Bot
+
+Indicator example using 3- and 8-candle simple moving averages.
+Setup and historical test example: https://github.com/VitalySvyatyuk/pocket_option_trading_bot#backtest
+Windows editions: https://policensor.com/pocket-option-bot/?utm_source=github&utm_medium=referral&utm_campaign=pocket_option_bot&utm_content=po_bot_indicators
+
+Binary options carry a high risk of loss. Historical results do not predict returns.
+"""
+
 import base64
 import json
 import os

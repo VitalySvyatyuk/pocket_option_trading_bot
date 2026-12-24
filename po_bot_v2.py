@@ -1,3 +1,12 @@
+"""Pocket Option Trading Bot
+
+v2.18 desktop interface with six base strategies and optional RSI and Supertrend filters.
+Setup and historical test example: https://github.com/VitalySvyatyuk/pocket_option_trading_bot#backtest
+Windows editions: https://policensor.com/pocket-option-bot/?utm_source=github&utm_medium=referral&utm_campaign=pocket_option_bot&utm_content=po_bot_v2
+
+Binary options carry a high risk of loss. Historical results do not predict returns.
+"""
+
 import asyncio
 import base64
 import json

@@ -1,3 +1,12 @@
+"""Pocket Option Trading Bot
+
+Random Forest classification on candle-derived features.
+Setup and historical test example: https://github.com/VitalySvyatyuk/pocket_option_trading_bot#backtest
+Windows editions: https://policensor.com/pocket-option-bot/?utm_source=github&utm_medium=referral&utm_campaign=pocket_option_bot&utm_content=po_bot_ml
+
+Binary options carry a high risk of loss. Historical results do not predict returns.
+"""
+
 import base64
 import json
 from datetime import datetime, timedelta
